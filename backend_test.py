@@ -162,7 +162,7 @@ class Chakra8APITester:
         # Test user registration
         test_user_data = {
             "name": f"Test User {datetime.now().strftime('%H%M%S')}",
-            "email": f"test_{datetime.now().strftime('%H%M%S')}@chakra8.test",
+            "email": f"test_{datetime.now().strftime('%H%M%S')}@example.com",
             "college": "Test University",
             "year": "3rd Year"
         }
